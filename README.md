@@ -2,6 +2,8 @@
 
 See where the space went. Then clean.
 
+[![GitHub Downloads](https://img.shields.io/github/downloads/JonasJoe233/rake-mac/total)](https://github.com/JonasJoe233/rake-mac/releases)
+
 [![Watch the 34-second video](docs/video-poster.jpg)](https://jonasjoe233.github.io/rake-mac/#video)
 
 <sub>Music: "Werq" Kevin MacLeod (incompetech.com) · [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/)</sub>
