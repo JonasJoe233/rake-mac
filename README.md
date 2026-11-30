@@ -3,9 +3,6 @@
 See where the space went. Then clean.
 一眼看清空间去哪了，再动手清理。
 
-Built for people who work with AI agents.
-为和 AI agent 一起干活的人而做。
-
 [![GitHub Downloads](https://img.shields.io/github/downloads/JonasJoe233/rake-mac/total)](https://github.com/JonasJoe233/rake-mac/releases) [![GitHub Release](https://img.shields.io/github/v/release/JonasJoe233/rake-mac)](https://github.com/JonasJoe233/rake-mac/releases) [![GitHub Stars](https://img.shields.io/github/stars/JonasJoe233/rake-mac)](https://github.com/JonasJoe233/rake-mac/stargazers) [![License](https://img.shields.io/github/license/JonasJoe233/rake-mac)](https://github.com/JonasJoe233/rake-mac/blob/main/LICENSE) [![macOS](https://img.shields.io/badge/macOS-13%2B-blue)](https://github.com/JonasJoe233/rake-mac#download)
 
 ![Disk map building](docs/rake-demo-map.gif)
