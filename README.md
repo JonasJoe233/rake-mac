@@ -8,9 +8,13 @@ Built for people who work with AI agents.
 
 [![GitHub Downloads](https://img.shields.io/github/downloads/JonasJoe233/rake-mac/total)](https://github.com/JonasJoe233/rake-mac/releases) [![GitHub Release](https://img.shields.io/github/v/release/JonasJoe233/rake-mac)](https://github.com/JonasJoe233/rake-mac/releases) [![GitHub Stars](https://img.shields.io/github/stars/JonasJoe233/rake-mac)](https://github.com/JonasJoe233/rake-mac/stargazers) [![License](https://img.shields.io/github/license/JonasJoe233/rake-mac)](https://github.com/JonasJoe233/rake-mac/blob/main/LICENSE) [![macOS](https://img.shields.io/badge/macOS-13%2B-blue)](https://github.com/JonasJoe233/rake-mac#download)
 
-[![Watch the 34-second video](docs/video-poster.jpg)](https://jonasjoe233.github.io/rake-mac/#video)
+![Disk map building](docs/rake-demo-map.gif)
 
-点击上方图片，在官网观看 34 秒演示视频（自动播放）。
+![The 283 GB question](docs/rake-demo-hook.gif)
+
+[Watch the full 34-second video](https://jonasjoe233.github.io/rake-mac/#video)
+
+上面是两段 8 秒动图，完整 34 秒视频在官网（自动播放）。
 
 <sub>Music: "Werq" Kevin MacLeod (incompetech.com) · [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/)</sub>
 
