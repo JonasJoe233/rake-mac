@@ -9,7 +9,7 @@ See where the space went. Then clean.
 
 [↻ 从头播放](https://raw.githubusercontent.com/JonasJoe233/rake-mac/main/docs/rake-demo-full.gif) · [Watch the full 34-second video](https://jonasjoe233.github.io/rake-mac/#video)
 
-上面是 18 秒动图，开头在「283 GB？」上停 2 秒；完整 34 秒视频在官网（自动播放）。
+上面是 18 秒动图，完整 34 秒视频在官网（自动播放）。
 
 <sub>Music: "Werq" Kevin MacLeod (incompetech.com) · [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/)</sub>
 
